@@ -552,8 +552,7 @@ PichuEvosAttacks:
 	dbw 1, BUBBLE
 	dbw 1, GROWL
 	dbw 5, THUNDERSHOCK
-	dbw 7, WATER_GUN
-	dbw 9, CANNON_BLAST
+	dbw 8, WATER_GUN
 	dbw 11, CONVERSION
 	dbw 11, CONVERSION2
 	dbw 13, THUNDER_WAVE
@@ -771,7 +770,7 @@ BellossomEvosAttacks:
 	db 0 ; no more level-up moves
 
 MarillEvosAttacks:
-	dbbw EVOLVE_LEVEL, 28, AZUMARILL
+	dbbw EVOLVE_LEVEL, 24, AZUMARILL
 	db 0 ; no more evolutions
 	dbw 1, BUBBLE
 	dbw 1, DEFENSE_CURL
@@ -781,8 +780,8 @@ MarillEvosAttacks:
 	dbw 13, CHARM
 	dbw 16, MAGNITUDE
 	dbw 20, BUBBLEBEAM
-	dbw 23, AURORA_BEAM
-	dbw 28, SONICBOOM
+	dbw 24, AURORA_BEAM
+	dbw 28, DRAGONBREATH
 	dbw 31, DIG
 	dbw 35, RAIN_DANCE
 	dbw 39, EARTHQUAKE
@@ -801,8 +800,8 @@ AzumarillEvosAttacks:
 	dbw 13, CHARM
 	dbw 16, MAGNITUDE
 	dbw 20, BUBBLEBEAM
-	dbw 23, AURORA_BEAM
-	dbw 28, SONICBOOM
+	dbw 24, AURORA_BEAM
+	dbw 28, DRAGONBREATH
 	dbw 32, DIG
 	dbw 36, RAIN_DANCE
 	dbw 40, EARTHQUAKE
@@ -838,8 +837,8 @@ PolitoedEvosAttacks:
 	dbw 13, CHARM
 	dbw 16, MAGNITUDE
 	dbw 20, BUBBLEBEAM
-	dbw 23, AURORA_BEAM
-	dbw 28, SONICBOOM
+	dbw 24, AURORA_BEAM
+	dbw 28, DRAGONBREATH
 	dbw 34, DIG
 	dbw 38, RAIN_DANCE
 	dbw 42, EARTHQUAKE
@@ -1071,7 +1070,7 @@ UmbreonEvosAttacks:
 	db 0 ; no more level-up moves
 
 MurkrowEvosAttacks:
-	dbbw EVOLVE_LEVEL, 28, GOLDEEN
+	dbbw EVOLVE_LEVEL, 24, GOLDEEN
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, LEER
@@ -1519,7 +1518,7 @@ SwinubEvosAttacks:
 	dbw 5, PURSUIT
 	dbw 8, ACID
 	dbw 12, ICY_WIND
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 22, AURORA_BEAM
 	dbw 24, CONFUSE_RAY
 	dbw 28, SHADOW_BALL
@@ -1537,7 +1536,7 @@ PiloswineEvosAttacks:
 	dbw 5, PURSUIT
 	dbw 8, ACID
 	dbw 12, ICY_WIND
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 22, AURORA_BEAM
 	dbw 24, CONFUSE_RAY
 	dbw 28, SHADOW_BALL
@@ -1669,7 +1668,7 @@ SkarmoryEvosAttacks:
 	db 0 ; no more level-up moves
 
 HoundourEvosAttacks:
-	dbbw EVOLVE_LEVEL, 28, HOUNDOOM
+	dbbw EVOLVE_LEVEL, 24, HOUNDOOM
 	db 0 ; no more evolutions
 	dbw 1, LICK
 	dbw 1, ABSORB
@@ -1678,11 +1677,11 @@ HoundourEvosAttacks:
 	dbw 12, RAZOR_LEAF
 	dbw 16, SPITE
 	dbw 19, ICY_WIND
-	dbw 23, MEGA_DRAIN
-	dbw 25, HYPNOSIS
-	dbw 28, MORNING_SUN
-	dbw 31, CURSE
-	dbw 34, SHADOW_BALL
+	dbw 24, MEGA_DRAIN
+	dbw 27, HYPNOSIS
+	dbw 30, MORNING_SUN
+	dbw 33, CURSE
+	dbw 36, SHADOW_BALL
 	dbw 39, DESTINY_BOND
 	dbw 42, RECOVER
 	dbw 45, GIGA_DRAIN
@@ -1700,10 +1699,10 @@ HoundoomEvosAttacks:
 	dbw 12, RAZOR_LEAF
 	dbw 16, SPITE
 	dbw 19, ICY_WIND
-	dbw 23, MEGA_DRAIN
-	dbw 25, HYPNOSIS
-	dbw 28, MORNING_SUN
-	dbw 32, CURSE
+	dbw 24, MEGA_DRAIN
+	dbw 27, HYPNOSIS
+	dbw 30, MORNING_SUN
+	dbw 33, CURSE
 	dbw 36, SHADOW_BALL
 	dbw 40, DESTINY_BOND
 	dbw 44, RECOVER
@@ -1793,7 +1792,7 @@ Porygon2EvosAttacks:
 	db 0 ; no more level-up moves
 
 StantlerEvosAttacks:
-	dbbw EVOLVE_LEVEL, 26, SMEARGLE
+	dbbw EVOLVE_LEVEL, 24, SMEARGLE
 	db 0 ; no more evolutions
 	dbw 1, POUND
 	dbw 1, GROWL
@@ -1803,17 +1802,17 @@ StantlerEvosAttacks:
 	dbw 13, SWEET_KISS
 	dbw 16, ENCORE
 	dbw 20, STOMP
-	dbw 23, DOUBLE_TEAM
-	dbw 26, LOVELY_KISS
-	dbw 29, BEAT_UP
-	dbw 32, SPIKES
-	dbw 35, MOONLIGHT
-	dbw 38, AMNESIA
-	dbw 38, BARRIER
-	dbw 41, SUPER_FANG
-	dbw 44, BATON_PASS
-	dbw 47, HEAL_BELL
-	dbw 50, RECOVER
+	dbw 24, DOUBLE_TEAM
+	dbw 27, LOVELY_KISS
+	dbw 30, BEAT_UP
+	dbw 33, SPIKES
+	dbw 36, MOONLIGHT
+	dbw 39, AMNESIA
+	dbw 39, BARRIER
+	dbw 42, SUPER_FANG
+	dbw 45, BATON_PASS
+	dbw 49, HEAL_BELL
+	dbw 52, RECOVER
 	db 0 ; no more level-up moves
 
 SmeargleEvosAttacks:
@@ -1841,7 +1840,7 @@ SmeargleEvosAttacks:
 	db 0 ; no more level-up moves
 
 TyrogueEvosAttacks:
-	dbbw EVOLVE_LEVEL, 26, HITMONTOP
+	dbbw EVOLVE_LEVEL, 24, HITMONTOP
 	db 0 ; no more evolutions
 	dbw 1, PURSUIT
 	dbw 1, LEER
@@ -1850,8 +1849,8 @@ TyrogueEvosAttacks:
 	dbw 12, SUPERSONIC
 	dbw 16, SCREECH
 	dbw 20, STOMP
-	dbw 23, WHIRLWIND
-	dbw 26, LOVELY_KISS
+	dbw 24, WHIRLWIND
+	dbw 27, LOVELY_KISS
 	dbw 31, LEECH_LIFE
 	dbw 36, MOONLIGHT
 	dbw 40, CRUNCH
@@ -1883,7 +1882,7 @@ HitmontopEvosAttacks:
 	db 0 ; no more level-up moves
 
 SmoochumEvosAttacks:
-	dbbw EVOLVE_LEVEL, 24, RATTATA
+	dbbw EVOLVE_LEVEL, 20, RATTATA
 	db 0 ; no more evolutions
 	dbw 1, KARATE_CHOP
 	dbw 1, LEER
@@ -1891,7 +1890,7 @@ SmoochumEvosAttacks:
 	dbw 9, MINIMIZE
 	dbw 13, COMET_PUNCH
 	dbw 16, ROCK_BLAST
-	dbw 21, ACID_ARMOR
+	dbw 20, ACID_ARMOR
 	dbw 24, MEGA_PUNCH
 	dbw 27, ROCK_SLIDE
 	dbw 32, BEAT_UP
@@ -1911,7 +1910,7 @@ ElekidEvosAttacks:
 	dbw 5, PURSUIT
 	dbw 8, ACID
 	dbw 12, ICY_WIND
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 22, AURORA_BEAM
 	dbw 24, CONFUSE_RAY
 	dbw 26, SHADOW_BALL
@@ -2427,7 +2426,7 @@ EIchirinEvosAttacks:
 	db 0 ; no more level-up moves
 
 CMurasaEvosAttacks:
-	dbbw EVOLVE_LEVEL, 20, MURASA
+	dbbw EVOLVE_LEVEL, 24, MURASA
 	db 0 ; no more evolutions
 	dbw 1, BUBBLE
 	dbw 1, HARDEN
@@ -2610,7 +2609,7 @@ EByakurenEvosAttacks:
 	db 0 ; no more level-up moves
 	
 CNueEvosAttacks:
-	dbbw EVOLVE_LEVEL, 21, NUE
+	dbbw EVOLVE_LEVEL, 24, NUE
 	db 0 ; no more evolutions
 	dbw 1, POISON_STING
 	dbw 1, PECK
@@ -2620,14 +2619,14 @@ CNueEvosAttacks:
 	dbw 14, CONFUSE_RAY
 	dbw 18, SMOG
 	dbw 21, WING_ATTACK
-	dbw 23, DOUBLE_TEAM
-	dbw 26, CONVERSION
-	dbw 26, CONVERSION2
-	dbw 29, DRILL_PECK
-	dbw 31, SCARY_FACE
-	dbw 35, SLUDGE_BOMB
-	dbw 38, ACID_ARMOR
-	dbw 41, TOXIC
+	dbw 24, DOUBLE_TEAM
+	dbw 27, CONVERSION
+	dbw 27, CONVERSION2
+	dbw 30, DRILL_PECK
+	dbw 33, SCARY_FACE
+	dbw 36, SLUDGE_BOMB
+	dbw 39, ACID_ARMOR
+	dbw 42, TOXIC
 	dbw 45, AEROBLAST
 	dbw 45, HEADWIND
 	db 0 ; no more level-up moves

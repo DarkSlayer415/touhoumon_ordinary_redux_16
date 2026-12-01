@@ -1,6 +1,6 @@
 	db 0 ; species ID placeholder
 	
-	db  65,  65,  65,  65,  65,  65
+	db  55,  30,  45,  65,  30,  45
 	;   hp  atk  def  spd  sat  sdf
 
 	db NORMAL, NORMAL ; type

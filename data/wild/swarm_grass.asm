@@ -6,62 +6,62 @@ SwarmGrassWildMons:
 	map_id DARK_CAVE_VIOLET_ENTRANCE
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 6, GROWLITHE
-	db 5, CYNDAQUIL
-	db 6, WOBBUFFET
-	db 6, WOBBUFFET
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
+	dbw 4, GROWLITHE
+	dbw 5, CYNDAQUIL
+	dbw 4, WOBBUFFET
+	dbw 4, WOBBUFFET
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
 	; day
-	db 6, GROWLITHE
-	db 5, CYNDAQUIL
-	db 6, WOBBUFFET
-	db 6, WOBBUFFET
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
+	dbw 4, GROWLITHE
+	dbw 5, CYNDAQUIL
+	dbw 4, WOBBUFFET
+	dbw 4, WOBBUFFET
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
 	; nite
-	db 6, GROWLITHE
-	db 5, CYNDAQUIL
-	db 6, WOBBUFFET
-	db 6, WOBBUFFET
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
-	db 5, CYNDAQUIL
+	dbw 4, GROWLITHE
+	dbw 5, CYNDAQUIL
+	dbw 4, WOBBUFFET
+	dbw 4, WOBBUFFET
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
+	dbw 5, CYNDAQUIL
 
 ; CKaguya swarm
 	map_id ROUTE_35
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 13, PIDGEY
-	db 13, TENTACOOL
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
+	dbw 13, CATERPIE
+	dbw 13, BELLSPROUT
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
 	; day
-	db 13, PIDGEY
-	db 13, TENTACOOL
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
+	dbw 13, PIDGEY
+	dbw 13, TENTACOOL
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
 	; nite
-	db 13, GROWLITHE
-	db 13, SENTRET
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
-	db 15, CHIKORITA
+	dbw 13, MAGBY 
+	dbw 13, ELEKID
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
+	dbw 13, CHIKORITA
 
 	db -1 ; end

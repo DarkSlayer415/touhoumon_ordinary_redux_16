@@ -21,9 +21,6 @@ NewPokedexOrder:
 	dw VOLTORB		;CTokiko
 	dw ELECTRODE	;Tokiko
 	dw SCIZOR		;ETokiko
-	dw PONYTA		;CMomiji
-	dw RAPIDASH		;Momiji
-	dw ELECTABUZZ	;EMomiji
 	dw GASTLY		;CMystia
 	dw HAUNTER		;Mystia
 	dw GENGAR		;EMystia
@@ -39,6 +36,15 @@ NewPokedexOrder:
 	dw SNUBBULL		;CSara
 	dw GRANBULL		;Sara
 	dw QWILFISH		;ESara
+	dw PONYTA		;CMomiji
+	dw RAPIDASH		;Momiji
+	dw ELECTABUZZ	;EMomiji
+	dw PIDGEY		;CAya
+	dw PIDGEOTTO	;Aya
+	dw PIDGEOT		;EAya
+	dw NATU			;CHatate
+	dw XATU			;Hatate
+	dw CELEBI		;EHatate
 	dw SPEAROW		;CShizuha
 	dw FEAROW		;Shizuha
 	dw HITMONLEE	;EShizuha
@@ -75,12 +81,6 @@ NewPokedexOrder:
 	dw SUNKERN		;CFlandre
 	dw SUNFLORA		;Flandre
 	dw YANMA		;EFlandre
-	dw NIDORAN_M	;CYuugi
-	dw NIDORINO		;Yuugi
-	dw NIDOKING		;EYuugi
-	dw SMOOCHUM		;CSuika
-	dw RATTATA		;Suika
-	dw RATICATE		;ESuika
 	dw GIRAFARIG	;CTenshi
 	dw PINECO		;Tenshi
 	dw FORRETRESS	;ETenshi
@@ -90,16 +90,10 @@ NewPokedexOrder:
 	dw CKOGASA		;CKogasa
 	dw KOGASA		;Kogasa
 	dw EKOGASA		;EKogasa
-	dw PIDGEY		;CAya
-	dw PIDGEOTTO	;Aya
-	dw PIDGEOT		;EAya
-	dw NATU			;CHatate
-	dw XATU			;Hatate
-	dw CELEBI		;EHatate
+	dw UNOWN		;Kosuzu
 	dw CBYAKUREN	;CByakuren
 	dw BYAKUREN		;Byakuren
 	dw EBYAKUREN	;EByakuren
-	dw UNOWN		;Kosuzu
 	dw WEEDLE		;CCirno
 	dw KAKUNA		;Cirno	
 	dw BEEDRILL		;ECirno
@@ -112,15 +106,6 @@ NewPokedexOrder:
 	dw HOOTHOOT		;CKotohime
 	dw NOCTOWL		;Kotohime
 	dw SLOWKING		;EKotohime
-	dw MAREEP		;CKoishi
-	dw FLAAFFY		;Koishi
-	dw AMPHAROS		;EKoishi
-	dw MAGBY		;CYuki
-	dw SLUGMA		;Yuki
-	dw MAGCARGO		;EYuki
-	dw ELEKID		;CMai
-	dw SWINUB		;Mai
-	dw PILOSWINE	;EMai
 	dw SLOWPOKE		;CHina
 	dw SLOWBRO		;Hina
 	dw MAGMAR		;EHina
@@ -156,6 +141,18 @@ NewPokedexOrder:
 	dw SANDSHREW	;CEllen
 	dw SANDSLASH	;Ellen
 	dw AERODACTYL	;EEllen
+	dw FARFETCH_D	;CSatori
+	dw DODUO		;Satori
+	dw DODRIO		;ESatori
+	dw MAREEP		;CKoishi
+	dw FLAAFFY		;Koishi
+	dw AMPHAROS		;EKoishi
+	dw MAGBY		;CYuki
+	dw SLUGMA		;Yuki
+	dw MAGCARGO		;EYuki
+	dw ELEKID		;CMai
+	dw SWINUB		;Mai
+	dw PILOSWINE	;EMai
 	dw AKYUU		;Akyuu
 	dw WOOPER		;CKeine
 	dw QUAGSIRE		;Keine
@@ -188,6 +185,12 @@ NewPokedexOrder:
 	dw MARILL		;CSuwako
 	dw AZUMARILL	;Suwako
 	dw POLITOED		;ESuwako
+	dw NIDORAN_M	;CYuugi
+	dw NIDORINO		;Yuugi
+	dw NIDOKING		;EYuugi
+	dw SMOOCHUM		;CSuika
+	dw RATTATA		;Suika
+	dw RATICATE		;ESuika
 	dw CICHIRIN		;CIchirin
 	dw ICHIRIN		;Ichirin
 	dw EICHIRIN		;EIchirin
@@ -197,9 +200,6 @@ NewPokedexOrder:
 	dw CNUE			;CNue
 	dw NUE			;Nue
 	dw ENUE			;ENue
-	dw FARFETCH_D	;CSatori
-	dw DODUO		;Satori
-	dw DODRIO		;ESatori
 	dw POLIWAG		;CKomachi
 	dw POLIWHIRL	;Komachi
 	dw POLIWRATH	;EKomachi	

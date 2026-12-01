@@ -319,21 +319,29 @@ ChooseWildEncounter:
 	add hl, bc ; this selects our mon
 	ld a, [hli]
 	ld b, a
-; If the Pokemon is encountered by surfing, we need to give the levels some variety.
-	call CheckOnWater
-	jr nz, .ok
+; If the Pokemon is encountered in a special way, skip randomizing level.
+	ld a, [wBattleType]
+	cp BATTLETYPE_SUICUNE
+	jr z, .ok
+	cp BATTLETYPE_ROAMING
+	jr z, .ok
+	cp BATTLETYPE_FORCESHINY
+	jr z, .ok
+	cp BATTLETYPE_FORCEITEM
+	jr z, .ok
 ; Check if we buff the wild mon, and by how much.
+; 30% for no increase, 30% for +1, 20% for +2, 10% for +3, 10% for +4
 	call Random
-	cp 35 percent
+	cp 30 percent
 	jr c, .ok
 	inc b
-	cp 65 percent
+	cp 60 percent
 	jr c, .ok
 	inc b
-	cp 85 percent
+	cp 80 percent
 	jr c, .ok
 	inc b
-	cp 95 percent
+	cp 90 percent
 	jr c, .ok
 	inc b
 ; Store the level

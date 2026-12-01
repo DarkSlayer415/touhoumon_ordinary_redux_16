@@ -332,7 +332,7 @@ BlastoiseEvosAttacks:
 	db 0 ; no more level-up moves
 
 CaterpieEvosAttacks:
-	dbbw EVOLVE_LEVEL, 20, METAPOD
+	dbbw EVOLVE_LEVEL, 21, METAPOD
 	db 0 ; no more evolutions
 	dbw 1, CONFUSION
 	dbw 1, TELEPORT
@@ -350,7 +350,7 @@ CaterpieEvosAttacks:
 	db 0 ; no more level-up moves
 
 MetapodEvosAttacks:
-	dbbw EVOLVE_LEVEL, 38, BUTTERFREE
+	dbbw EVOLVE_LEVEL, 35, BUTTERFREE
 	db 0 ; no more evolutions
 	dbw 1, CONFUSION
 	dbw 1, TELEPORT
@@ -507,7 +507,7 @@ RattataEvosAttacks:
 	dbw 9, MINIMIZE
 	dbw 13, COMET_PUNCH
 	dbw 16, ROCK_BLAST
-	dbw 21, ACID_ARMOR
+	dbw 20, ACID_ARMOR
 	dbw 24, MEGA_PUNCH
 	dbw 27, ROCK_SLIDE
 	dbw 33, BEAT_UP
@@ -527,7 +527,7 @@ RaticateEvosAttacks:
 	dbw 9, MINIMIZE
 	dbw 13, COMET_PUNCH
 	dbw 16, ROCK_BLAST
-	dbw 21, ACID_ARMOR
+	dbw 20, ACID_ARMOR
 	dbw 24, MEGA_PUNCH
 	dbw 27, ROCK_SLIDE
 	dbw 33, BEAT_UP
@@ -625,10 +625,9 @@ PikachuEvosAttacks:
 	dbw 1, BUBBLE
 	dbw 1, GROWL
 	dbw 5, THUNDERSHOCK
-	dbw 7, WATER_GUN
-	dbw 9, CANNON_BLAST
-	dbw 11, CONVERSION
-	dbw 11, CONVERSION2
+	dbw 8, WATER_GUN
+	dbw 12, CONVERSION
+	dbw 12, CONVERSION2
 	dbw 14, THUNDER_WAVE
 	dbw 16, SPARK
 	dbw 20, BUBBLEBEAM
@@ -645,10 +644,9 @@ RaichuEvosAttacks:
 	dbw 1, BUBBLE
 	dbw 1, GROWL
 	dbw 5, THUNDERSHOCK
-	dbw 7, WATER_GUN
-	dbw 9, CANNON_BLAST
-	dbw 11, CONVERSION
-	dbw 11, CONVERSION2
+	dbw 8, WATER_GUN
+	dbw 12, CONVERSION
+	dbw 12, CONVERSION2
 	dbw 14, THUNDER_WAVE
 	dbw 16, SPARK
 	dbw 20, BUBBLEBEAM
@@ -706,7 +704,7 @@ NidoranFEvosAttacks:
 	dbw 9, CONFUSE_RAY
 	dbw 12, PSYBEAM
 	dbw 15, HYPNOSIS
-	dbw 17, SLUDGE
+	dbw 17, SMOG
 	dbw 20, AURORA_BEAM
 	dbw 24, GLARE
 	dbw 29, PSYCHIC_M
@@ -726,7 +724,7 @@ NidorinaEvosAttacks:
 	dbw 9, CONFUSE_RAY
 	dbw 12, PSYBEAM
 	dbw 15, HYPNOSIS
-	dbw 17, SLUDGE
+	dbw 17, SMOG
 	dbw 20, AURORA_BEAM
 	dbw 26, GLARE
 	dbw 32, PSYCHIC_M
@@ -740,7 +738,7 @@ NidoqueenEvosAttacks:
 	db 0 ; no more evolutions
 	dbw 1, BATON_PASS
 	dbw 1, CONFUSE_RAY
-	dbw 1, SLUDGE
+	dbw 1, SMOG
 	dbw 1, PSYBEAM
 	dbw 16, HYPNOSIS
 	dbw 20, AURORA_BEAM
@@ -1371,11 +1369,11 @@ AbraEvosAttacks:
 	dbw 5, SPIKES
 	dbw 9, SAFEGUARD
 	dbw 14, PSYBEAM
-	dbw 18, SPITE
+	dbw 18, DRAGONBREATH
 	dbw 24, KINESIS
 	dbw 28, GLARE
 	dbw 32, PSYCHIC_M
-	dbw 36, SHADOW_BALL
+	dbw 36, DRAGON_RAGE
 	dbw 42, MEDITATE
 	dbw 46, MIRROR_COAT
 	dbw 50, FUTURE_SIGHT
@@ -1390,12 +1388,12 @@ KadabraEvosAttacks:
 	dbw 5, SPIKES
 	dbw 9, SAFEGUARD
 	dbw 14, PSYBEAM
-	dbw 18, SONICBOOM
+	dbw 18, DRAGONBREATH
 	dbw 24, KINESIS
 	dbw 28, GLARE
-	dbw 32, DRAGONBREATH
-	dbw 36, PSYCHIC_M
-	dbw 42, DRAGON_RAGE
+	dbw 32, PSYCHIC_M
+	dbw 36, DRAGON_RAGE
+	dbw 42, MEDITATE
 	dbw 48, FUTURE_SIGHT
 	dbw 52, MYSTIC_BOMB
 	dbw 56, SACRED_FIRE
@@ -1408,12 +1406,12 @@ AlakazamEvosAttacks:
 	dbw 5, SPIKES
 	dbw 9, SAFEGUARD
 	dbw 14, PSYBEAM
-	dbw 18, SONICBOOM
+	dbw 18, DRAGONBREATH
 	dbw 24, KINESIS
 	dbw 28, GLARE
-	dbw 32, DRAGONBREATH
-	dbw 36, PSYCHIC_M
-	dbw 42, DRAGON_RAGE
+	dbw 32, PSYCHIC_M
+	dbw 36, DRAGON_RAGE
+	dbw 44, MEDITATE
 	dbw 50, FUTURE_SIGHT
 	dbw 56, MYSTIC_BOMB
 	dbw 60, SACRED_FIRE
@@ -1972,15 +1970,15 @@ GengarEvosAttacks:
 	db 0 ; no more level-up moves
 
 OnixEvosAttacks:
-	dbbw EVOLVE_LEVEL, 30, DROWZEE
+	dbbw EVOLVE_LEVEL, 28, DROWZEE
 	db 0 ; no more evolutions
 	dbw 1, THUNDERSHOCK
 	dbw 1, THUNDER_WAVE
 	dbw 10, TWISTER
 	dbw 15, SWIFT
 	dbw 20, SPARK
-	dbw 25, SONICBOOM
-	dbw 30, THUNDERBOLT
+	dbw 25, DRAGONBREATH
+	dbw 28, THUNDERBOLT
 	dbw 33, SAFEGUARD
 	dbw 36, DRAGON_RAGE
 	dbw 39, RAIN_DANCE
@@ -1996,7 +1994,7 @@ DrowzeeEvosAttacks:
 	dbw 10, TWISTER
 	dbw 15, SWIFT
 	dbw 20, SPARK
-	dbw 25, SONICBOOM
+	dbw 25, DRAGONBREATH
 	dbw 30, THUNDERBOLT
 	dbw 34, SAFEGUARD
 	dbw 38, DRAGON_RAGE
@@ -2012,7 +2010,7 @@ HypnoEvosAttacks:
 	dbw 10, TWISTER
 	dbw 15, SWIFT
 	dbw 20, SPARK
-	dbw 25, SONICBOOM
+	dbw 25, DRAGONBREATH
 	dbw 30, THUNDERBOLT
 	dbw 36, SAFEGUARD
 	dbw 40, DRAGON_RAGE
@@ -2107,7 +2105,7 @@ ExeggcuteEvosAttacks:
 	dbw 5, SMOKESCREEN
 	dbw 9, POISON_GAS
 	dbw 13, CANNON_BLAST
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 19, BUBBLEBEAM
 	dbw 23, AURORA_BEAM
 	dbw 25, OCTAZOOKA
@@ -2128,7 +2126,7 @@ ExeggutorEvosAttacks:
 	dbw 7, SMOKESCREEN
 	dbw 9, POISON_GAS
 	dbw 13, CANNON_BLAST
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 19, BUBBLEBEAM
 	dbw 23, AURORA_BEAM
 	dbw 25, OCTAZOOKA
@@ -2671,7 +2669,7 @@ LaprasEvosAttacks:
 	dbw 7, SMOKESCREEN
 	dbw 9, POISON_GAS
 	dbw 13, CANNON_BLAST
-	dbw 16, SLUDGE
+	dbw 16, SMOG
 	dbw 19, BUBBLEBEAM
 	dbw 23, AURORA_BEAM
 	dbw 25, OCTAZOOKA

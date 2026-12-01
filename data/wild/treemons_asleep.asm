@@ -1,9 +1,7 @@
 ; Used by CheckSleepingTreeMon
 
-AsleepTreeMonsNite: ;LilyWhite, CSunny/Sunny, Kanako/EKanako, Daiyousei, Himawari, CKanako
+AsleepTreeMonsNite: ;LilyWhite, Kanako/EKanako, Daiyousei, Fairy, CKanako
 	dw VULPIX
-	dw MANKEY
-	dw PRIMEAPE
 	dw GOLDEEN
 	dw SEAKING
 	dw MAGIKARP
@@ -11,28 +9,20 @@ AsleepTreeMonsNite: ;LilyWhite, CSunny/Sunny, Kanako/EKanako, Daiyousei, Himawar
 	dw MURKROW
 	dw -1 ; end
 
-AsleepTreeMonsDay: ;Suika/ESuika, LilyBlack, CStar/Star, CLuna/Luna, CYuyuko/Yuyuko/EYuyuko, CSuika
+AsleepTreeMonsDay: ;Suika/ESuika, LilyBlack, CYuyuko/Yuyuko/EYuyuko, CSuika
 	dw RATTATA
 	dw RATICATE
 	dw ZUBAT
-	dw MEOWTH
-	dw PERSIAN
-	dw PSYDUCK
-	dw GOLDUCK
 	dw HOUNDOUR
 	dw HOUNDOOM
 	dw KINGDRA
 	dw SMOOCHUM
 	dw -1 ; end
 
-AsleepTreeMonsMorn:
+AsleepTreeMonsMorn: ;Suika/ESuika, LilyBlack, CYuyuko/Yuyuko/EYuyuko, CSuika
 	dw RATTATA
 	dw RATICATE
 	dw ZUBAT
-	dw MEOWTH
-	dw PERSIAN
-	dw PSYDUCK
-	dw GOLDUCK
 	dw HOUNDOUR
 	dw HOUNDOOM
 	dw KINGDRA

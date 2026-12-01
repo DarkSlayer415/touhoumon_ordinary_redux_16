@@ -1,4 +1,16 @@
-DEF time_group EQUS "0," ; use the nth TimeFishGroups entry
+DEF TIME_GROUP EQU 0 ; use the nth TimeFishGroups entry
+
+; TODO: Reformat encounter tables.
+; Old Rod: Hina (SLOWPOKE, SLOWBRO, MAGMAR)
+; Shore: Chiyuri (CHINCHOU, LANTURN, SUDOWOODO)
+; Ocean: Murasa (CMURASA, MURASA, EMURASA)
+; Lake: Suwako (MARILL, AZUMARILL, POLITOED
+; Pond: Nitori (PICHU, PIKACHU, RAICHU)
+; Remoraid (River): Komachi (POLIWAG, POLIWHIRL, POLIWRATH)
+; Dratini: Iku (ONIX, DROWZEE, HYPNO)
+; Gyarados (Generic): Hina
+; Qwilfish: Eirin swarms (TOTODILE)
+; Whirl Islands: Chiyuri + Murasa
 
 MACRO fishgroup
 ; chance, old rod, good rod, super rod
@@ -8,7 +20,7 @@ ENDM
 
 FishGroups:
 ; entries correspond to FISHGROUP_* constants
-	table_width FISHGROUP_DATA_LENGTH, FishGroups
+	table_width FISHGROUP_DATA_LENGTH
 	fishgroup 50 percent + 1, .Shore_Old,            .Shore_Good,            .Shore_Super
 	fishgroup 50 percent + 1, .Ocean_Old,            .Ocean_Good,            .Ocean_Super
 	fishgroup 50 percent + 1, .Lake_Old,             .Lake_Good,             .Lake_Super
@@ -24,210 +36,210 @@ FishGroups:
 	fishgroup 50 percent + 1, .Qwilfish_NoSwarm_Old, .Qwilfish_NoSwarm_Good, .Qwilfish_NoSwarm_Super
 	assert_table_length NUM_FISHGROUPS
 
-.Shore_Old:
-	db  50 percent + 1, SLOWPOKE,   10
-	db  75 percent + 1, SLOWPOKE,   10
-	db 100 percent,     CHINCHOU,   10
+.Shore_Old: ; Chiyuri
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, CHINCHOU
+	dbbw 100 percent,     10, CHINCHOU
 .Shore_Good:
-	db  50 percent,     POLIWAG,    20
-	db  60 percent,     CHINCHOU,   20
-	db  80 percent + 1, CHINCHOU,   20
-	db 100 percent,     time_group 0
+	dbbw  35 percent,     20, SLOWPOKE
+	dbbw  70 percent,     20, CHINCHOU
+	dbbw  90 percent + 1, 20, SLOWBRO
+	dbbw 100 percent,     0, TIME_GROUP
 .Shore_Super:
-	db  40 percent,     MAGMAR,     40
-	db  70 percent,     time_group 1
-	db  90 percent + 1, POLIWRATH,  40
-	db 100 percent,     SUDOWOODO,  40
+	dbbw  40 percent,     40, MAGMAR
+	dbbw  70 percent,     1, TIME_GROUP
+	dbbw  90 percent + 1, 40, SUDOWOODO
+	dbbw 100 percent,     40, SUDOWOODO
 
-.Ocean_Old:
-	db  50 percent + 1, POLIWAG,    10
-	db  75 percent + 1, CHINCHOU,   10
-	db 100 percent,     CHINCHOU,   10
+.Ocean_Old: ; Murasa
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, CMURASA
+	dbbw 100 percent,     10, CMURASA
 .Ocean_Good:
-	db  25 percent,     POLIWAG,    20
-	db  50 percent,     POLIWHIRL,  24
-	db  75 percent + 1, CHINCHOU,   20
-	db 100 percent,     time_group 2
+	dbbw  35 percent,     20, SLOWPOKE
+	dbbw  70 percent,     20, CMURASA
+	dbbw  90 percent + 1, 20, SLOWBRO
+	dbbw 100 percent,     2, TIME_GROUP
 .Ocean_Super:
-	db  25 percent,     LANTURN,    40
-	db  50 percent,     time_group 3
-	db  75 percent + 1, POLIWHIRL,  40
-	db 100 percent,     POLIWRATH,  40
+	dbbw  40 percent,     40, MAGMAR
+	dbbw  70 percent,     3, TIME_GROUP
+	dbbw  90 percent + 1, 40, EMURASA
+	dbbw 100 percent,     40, EMURASA
 
-.Lake_Old:
-	db  50 percent + 1, ONIX,   	10
-	db  75 percent + 1, MARILL,   	10
-	db 100 percent,     MARILL,     10
+.Lake_Old: ; Suwako
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, MARILL
+	dbbw 100 percent,     10, MARILL
 .Lake_Good:
-	db  35 percent,     ONIX,   	20
-	db  70 percent,     MARILL,     20
-	db  85 percent + 1, ONIX,    	25
-	db 100 percent,     time_group 4
+	dbbw  35 percent,     20, MARILL
+	dbbw  70 percent,     20, ONIX
+	dbbw  90 percent + 1, 20, SLOWPOKE
+	dbbw 100 percent,     4, TIME_GROUP
 .Lake_Super:
-	db  35 percent,     AZUMARILL,  35
-	db  70 percent,     time_group 5
-	db  85 percent + 1, HYPNO,   	40
-	db 100 percent,     POLITOED,   40
+	dbbw  40 percent,     40, AZUMARILL
+	dbbw  70 percent,     5, TIME_GROUP
+	dbbw  90 percent + 1, 40, POLITOED
+	dbbw 100 percent,     40, HYPNO
 
-.Pond_Old:
-	db  70 percent + 1, SLOWPOKE,   10
-	db  85 percent + 1, PICHU,      10
-	db 100 percent,     PICHU,      10
+.Pond_Old: ; Nitori
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, PICHU
+	dbbw 100 percent,     10, PICHU
 .Pond_Good:
-	db  50 percent,     SLOWBRO,    20
-	db  60 percent,     PIKACHU,    20
-	db  80 percent + 1, PIKACHU,    20
-	db 100 percent,     time_group 6
+	dbbw  35 percent,     20, SLOWPOKE
+	dbbw  70 percent,     20, PICHU
+	dbbw  90 percent + 1, 20, PIKACHU
+	dbbw 100 percent,     6, TIME_GROUP
 .Pond_Super:
-	db  40 percent,     MAGMAR,     40
-	db  70 percent,     time_group 7
-	db  90 percent + 1, RAICHU,     40
-	db 100 percent,     RAICHU,     40
+	dbbw  40 percent,     40, PIKACHU
+	dbbw  70 percent,     7, TIME_GROUP
+	dbbw  90 percent + 1, 40, RAICHU
+	dbbw 100 percent,     40, POLITOED
 
-.Dratini_Old:
-	db  70 percent + 1, ONIX,   	10
-	db  85 percent + 1, ONIX,   	10
-	db 100 percent,     ONIX,   	10
+.Dratini_Old: ; Iku
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, ONIX
+	dbbw 100 percent,     10, ONIX
 .Dratini_Good:
-	db  35 percent,     ONIX,   	20
-	db  70 percent,     ONIX,   	20
-	db  90 percent + 1, ONIX,   	20
-	db 100 percent,     time_group 8
+	dbbw  35 percent,     24, ONIX
+	dbbw  70 percent,     24, ONIX
+	dbbw  90 percent + 1, 28, DROWZEE
+	dbbw 100 percent,     8, TIME_GROUP
 .Dratini_Super:
-	db  40 percent,     ONIX,   	40
-	db  70 percent,     time_group 9
-	db  90 percent + 1, DROWZEE,   	40
-	db 100 percent,     HYPNO,  	40
+	dbbw  40 percent,     40, DROWZEE
+	dbbw  70 percent,     9, TIME_GROUP
+	dbbw  90 percent + 1, 40, DROWZEE
+	dbbw 100 percent,     40, DROWZEE
 
-.Qwilfish_Swarm_Old:
-	db  70 percent + 1, TOTODILE,   10
-	db  85 percent + 1, TOTODILE,   10
-	db 100 percent,     TOTODILE,   10
+.Qwilfish_Swarm_Old: ; Eirin 
+	dbbw  70 percent + 1, 10, TOTODILE
+	dbbw  90 percent + 1, 10, TOTODILE
+	dbbw 100 percent,     10, TOTODILE
 .Qwilfish_Swarm_Good:
-	db  35 percent,     TOTODILE,   15
-	db  70 percent,     TOTODILE,   15
-	db  90 percent + 1, TOTODILE,   15
-	db 100 percent,     time_group 10
+	dbbw  35 percent,     17, TOTODILE
+	dbbw  70 percent,     17, TOTODILE
+	dbbw  90 percent + 1, 17, TOTODILE
+	dbbw 100 percent,     10, TIME_GROUP
 .Qwilfish_Swarm_Super:
-	db  40 percent,     TOTODILE,   17
-	db  70 percent,     time_group 11
-	db  90 percent + 1, TOTODILE,   17
-	db 100 percent,     TOTODILE,   17
+	dbbw  40 percent,     20, TOTODILE
+	dbbw  70 percent,     11, TIME_GROUP
+	dbbw  90 percent + 1, 20, TOTODILE
+	dbbw 100 percent,     20, TOTODILE
 
-.Remoraid_Swarm_Old:
-	db  70 percent + 1, SLOWPOKE,   10
-	db  85 percent + 1, SLOWPOKE,   10
-	db 100 percent,     SLOWPOKE,   10
+.Remoraid_Swarm_Old: ; Komachi
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, POLIWAG
+	dbbw 100 percent,     10, POLIWAG
 .Remoraid_Swarm_Good:
-	db  35 percent,     SLOWBRO,    20
-	db  70 percent,     SLOWBRO,    20
-	db  90 percent + 1, SLOWBRO,    20
-	db 100 percent,     time_group 12
+	dbbw  35 percent,     20, SLOWBRO
+	dbbw  70 percent,     20, POLIWAG
+	dbbw  90 percent + 1, 20, POLIWAG
+	dbbw 100 percent,     12, TIME_GROUP
 .Remoraid_Swarm_Super:
-	db  40 percent,     MAGMAR,   	40
-	db  70 percent,     time_group 13
-	db  90 percent + 1, MAGMAR,   	40
-	db 100 percent,     MAGMAR,   	40
+	dbbw  40 percent,     40, POLIWRATH
+	dbbw  70 percent,     13, TIME_GROUP
+	dbbw  90 percent + 1, 40, POLIWHIRL
+	dbbw 100 percent,     40, POLIWHIRL
 
-.Gyarados_Old:
-	db  70 percent + 1, SLOWPOKE,   10
-	db  85 percent + 1, SLOWPOKE,   10
-	db 100 percent,     SLOWPOKE,   10
+.Gyarados_Old: ; Hina
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, SLOWPOKE
+	dbbw 100 percent,     10, SLOWPOKE
 .Gyarados_Good:
-	db  35 percent,     SLOWBRO,    20
-	db  70 percent,     SLOWBRO,    20
-	db  90 percent + 1, SLOWBRO,    20
-	db 100 percent,     time_group 14
+	dbbw  35 percent,     20, SLOWPOKE
+	dbbw  70 percent,     20, SLOWPOKE
+	dbbw  90 percent + 1, 20, SLOWBRO
+	dbbw 100 percent,     14, TIME_GROUP
 .Gyarados_Super:
-	db  40 percent,     MAGMAR,   	40
-	db  70 percent,     time_group 15
-	db  90 percent + 1, MAGMAR,   	40
-	db 100 percent,     MAGMAR,   	40
+	dbbw  40 percent,     40, MAGMAR
+	dbbw  70 percent,     15, TIME_GROUP
+	dbbw  90 percent + 1, 40, MAGMAR
+	dbbw 100 percent,     40, MAGMAR
 
-.Dratini_2_Old:
-	db  70 percent + 1, ONIX,   	10
-	db  85 percent + 1, ONIX,   	10
-	db 100 percent,     ONIX,   	10
+.Dratini_2_Old: ; Iku
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, ONIX
+	dbbw 100 percent,     10, ONIX
 .Dratini_2_Good:
-	db  35 percent,     ONIX,   	20
-	db  70 percent,     ONIX,   	20
-	db  90 percent + 1, ONIX,   	20
-	db 100 percent,     time_group 16
+	dbbw  35 percent,     20, ONIX
+	dbbw  70 percent,     20, ONIX
+	dbbw  90 percent + 1, 20, ONIX
+	dbbw 100 percent,     16, TIME_GROUP
 .Dratini_2_Super:
-	db  40 percent,     ONIX,   	30
-	db  70 percent,     time_group 17
-	db  90 percent + 1, DROWZEE,    40
-	db 100 percent,     HYPNO,  	40
+	dbbw  40 percent,     35, HYPNO
+	dbbw  70 percent,     17, TIME_GROUP
+	dbbw  90 percent + 1, 35, HYPNO
+	dbbw 100 percent,     35, HYPNO
 
-.WhirlIslands_Old:
-	db  70 percent + 1, POLIWAG,    10
-	db  85 percent + 1, POLIWAG,    10
-	db 100 percent,     POLIWAG,    10
+.WhirlIslands_Old: ; Chiyuri + Murasa
+	dbbw  50 percent + 1, 10, CMURASA
+	dbbw  75 percent + 1, 10, CHINCHOU
+	dbbw 100 percent,     10, CHINCHOU
 .WhirlIslands_Good:
-	db  35 percent,     POLIWAG,    20
-	db  70 percent,     POLIWHIRL,  24
-	db  90 percent + 1, POLIWHIRL,  24
-	db 100 percent,     time_group 18
+	dbbw  25 percent,     20, CMURASA
+	dbbw  50 percent,     24, MURASA
+	dbbw  75 percent + 1, 24, LANTURN
+	dbbw 100 percent,     18, TIME_GROUP
 .WhirlIslands_Super:
-	db  40 percent,     POLIWHIRL,  40
-	db  70 percent,     time_group 19
-	db  90 percent + 1, POLIWHIRL,  40
-	db 100 percent,     POLIWHIRL,  40
+	dbbw  25 percent,     40, KRABBY
+	dbbw  50 percent,     19, TIME_GROUP
+	dbbw  75 percent + 1, 40, KINGLER
+	dbbw 100 percent,     40, SEADRA
 
 .Qwilfish_NoSwarm_Old:
 .Qwilfish_Old:
-	db  70 percent + 1, SLOWPOKE,   10
-	db  95 percent + 1, SLOWPOKE,   10
-	db 100 percent,     TOTODILE,   10
+	dbbw  70 percent + 1, 10, SLOWPOKE
+	dbbw  85 percent + 1, 10, SLOWPOKE
+	dbbw 100 percent,     10, TOTODILE
 .Qwilfish_NoSwarm_Good:
 .Qwilfish_Good:
-	db  35 percent,     PIKACHU,    20
-	db  70 percent,     SLOWBRO,    20
-	db  95 percent + 1, SLOWBRO,    20
-	db 100 percent,     time_group 20
+	dbbw  35 percent,     20, SLOWPOKE
+	dbbw  70 percent,     20, SLOWBRO
+	dbbw  90 percent + 1, 17, TOTODILE
+	dbbw 100 percent,     20, TIME_GROUP
 .Qwilfish_NoSwarm_Super:
 .Qwilfish_Super:
-	db  40 percent,     RAICHU,     40
-	db  50 percent,     time_group 21
-	db  90 percent + 1, MAGMAR,     40
-	db 100 percent,     SLOWBRO,    40
+	dbbw  40 percent,     17, TOTODILE
+	dbbw  70 percent,     21, TIME_GROUP
+	dbbw  90 percent + 1, 17, TOTODILE
+	dbbw 100 percent,     17, TOTODILE
 
-.Remoraid_Old:
-	db  70 percent + 1, SLOWPOKE,   10
-	db  85 percent + 1, SLOWPOKE,   10
-	db 100 percent,     SLOWPOKE,   10
+.Remoraid_Old: ; Unused
+	dbbw  70 percent + 1, 10, MAGIKARP
+	dbbw  85 percent + 1, 10, MAGIKARP
+	dbbw 100 percent,     10, POLIWAG
 .Remoraid_Good:
-	db  35 percent,     SLOWBRO,    20
-	db  70 percent,     SLOWBRO,    20
-	db  90 percent + 1, SLOWBRO,    20
-	db 100 percent,     time_group 6
+	dbbw  35 percent,     20, MAGIKARP
+	dbbw  70 percent,     20, POLIWAG
+	dbbw  90 percent + 1, 20, POLIWAG
+	dbbw 100 percent,     6, TIME_GROUP
 .Remoraid_Super:
-	db  40 percent,     MAGMAR,     40
-	db  70 percent,     time_group 7
-	db  90 percent + 1, MAGMAR,   	40
-	db 100 percent,     MAGMAR,   	40
+	dbbw  40 percent,     40, POLIWAG
+	dbbw  70 percent,     7, TIME_GROUP
+	dbbw  90 percent + 1, 40, MAGIKARP
+	dbbw 100 percent,     40, REMORAID
 
 TimeFishGroups:
-	;  day              nite
-	db LANTURN,    24,  LANTURN,    24 ; 0
-	db SUDOWOODO,  40,  SUDOWOODO,  40 ; 1
-	db LANTURN,    24,  LANTURN,    24 ; 2
-	db SUDOWOODO,  40,  SUDOWOODO,  40 ; 3
-	db MARILL,     20,  MARILL,     20 ; 4
-	db DROWZEE,    35,  DROWZEE,    35 ; 5
-	db ONIX,       20,  ONIX,    	20 ; 6
-	db DROWZEE,    40,  DROWZEE,    40 ; 7
-	db DROWZEE,    30,  DROWZEE,    30 ; 8
-	db DROWZEE,    40,  DROWZEE,    40 ; 9
-	db TOTODILE,   15,  TOTODILE,   15 ; 10
-	db TOTODILE,   17,  TOTODILE,   17 ; 11
-	db SLOWBRO,    20,  SLOWBRO,    20 ; 12
-	db MAGMAR,     40,  MAGMAR,     40 ; 13
-	db SLOWBRO,    20,  SLOWBRO,    20 ; 14
-	db MAGMAR,     40,  MAGMAR,     40 ; 15
-	db DROWZEE,    30,  DROWZEE,    30 ; 16
-	db DROWZEE,    40,  DROWZEE,    40 ; 17
-	db POLIWHIRL,  24,  POLIWHIRL,  24 ; 18
-	db POLIWRATH,  40,  POLIWRATH,  40 ; 19
-	db TOTODILE,   15,  TOTODILE,   15 ; 20
-	db TOTODILE,   17,  TOTODILE,   17 ; 21
+	;     day             nite
+	dbwbw 24, LANTURN,    24, LANTURN    ; 0
+	dbwbw 40, SUDOWOODO,  40, SUDOWOODO  ; 1
+	dbwbw 20, MURASA,     20, MURASA     ; 2
+	dbwbw 40, EMURASA,    40, EMURASA    ; 3
+	dbwbw 20, SLOWBRO,    20, SLOWBRO    ; 4
+	dbwbw 40, MAGMAR,     40, MAGMAR     ; 5
+	dbwbw 20, SLOWBRO,    20, SLOWBRO    ; 6
+	dbwbw 40, MAGMAR,     40, MAGMAR     ; 7
+	dbwbw 20, DROWZEE,    24, DROWZEE    ; 8
+	dbwbw 40, HYPNO,      40, HYPNO      ; 9
+	dbwbw 17, TOTODILE,   17, TOTODILE   ; 10
+	dbwbw 20, TOTODILE,   20, TOTODILE   ; 11
+	dbwbw 24, POLIWHIRL,  24, POLIWHIRL  ; 12
+	dbwbw 40, POLIWHIRL,  40, POLIWHIRL  ; 13
+	dbwbw 20, SLOWBRO,    20, SLOWBRO    ; 14
+	dbwbw 40, MAGMAR,     40, MAGMAR     ; 15
+	dbwbw 28, DRATINI,    28, DRATINI    ; 16
+	dbwbw 35, HYPNO,      35, HYPNO      ; 17
+	dbwbw 20, CHINCHOU,   20, CHINCHOU   ; 18
+	dbwbw 40, SUDOWOODO,  40, SUDOWOODO  ; 19
+	dbwbw 17, TOTODILE,   17, TOTODILE   ; 20
+	dbwbw 17, TOTODILE,   17, TOTODILE    ; 21

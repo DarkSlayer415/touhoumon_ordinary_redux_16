@@ -5,20 +5,20 @@ ENDM
 
 GrassMonProbTable:
 	table_width 2, GrassMonProbTable
-	mon_prob 30,  0 ; 30% chance
-	mon_prob 60,  1 ; 30% chance
-	mon_prob 75,  2 ; 15% chance
-	mon_prob 90,  3 ; 15% chance
-	mon_prob 93,  4 ;  3% chance
-	mon_prob 96,  5 ;  3% chance
-	mon_prob 99,  6 ;  3% chance
-	mon_prob 100, 7 ;  1% chance
+	mon_prob 25,  0 ; 25% chance
+	mon_prob 50,  1 ; 25% chance
+	mon_prob 65,  2 ; 15% chance
+	mon_prob 80,  3 ; 15% chance
+	mon_prob 86,  4 ;  6% chance
+	mon_prob 92,  5 ;  6% chance
+	mon_prob 98,  6 ;  6% chance
+	mon_prob 100, 7 ;  2% chance
 	assert_table_length NUM_GRASSMON
 
 WaterMonProbTable:
 	table_width 2, WaterMonProbTable
-	mon_prob 40,  0 ; 40% chance
-	mon_prob 80,  1 ; 40% chance
-	mon_prob 90,  2 ; 10% chance
-	mon_prob 100, 3 ; 10 % chance
+	mon_prob 35,  0 ; 35% chance
+	mon_prob 70,  1 ; 35% chance
+	mon_prob 85,  2 ; 15% chance
+	mon_prob 100, 3 ; 15 % chance
 	assert_table_length NUM_WATERMON
