@@ -91,9 +91,6 @@ VermilionGymGuideScript:
 	closetext
 	end
 
-VermilionGymTrashCan:
-	jumptext VermilionGymTrashCanText
-
 VermilionGymStatue:
 	checkflag ENGINE_THUNDERBADGE
 	iftrue .Beaten
@@ -227,18 +224,18 @@ VermilionGymGuideText:
 	line "this time."
 
 	para "LT.SURGE is very"
-	line "cautious. He has"
+	line "cautious. He used"
 
-	para "traps set all over"
-	line "the GYM."
+	para "to have traps set"
+	line "all over the GYM."
 
-	para "But--he-heh--the"
-	line "traps aren't"
-	cont "active right now."
+	para "Now, you'll have"
+	line "to face off with"
+	cont "his best trainers"
 
-	para "You'll have no"
-	line "problem getting to"
-	cont "LT.SURGE."
+	para "to reach him!"
+	line "Good luck out"
+	cont "there, maggot!"
 	done
 
 VermilionGymGuideWinText:
@@ -249,42 +246,22 @@ VermilionGymGuideWinText:
 	line "nervous."
 	done
 
-VermilionGymTrashCanText:
-	text "Nope! Nothing here"
-	line "but trash."
-	done
-
 VermilionGym_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  4, 17, VERMILION_CITY, 7
-	warp_event  5, 17, VERMILION_CITY, 7
+	warp_event  4, 23, VERMILION_CITY, 7
+	warp_event  5, 23, VERMILION_CITY, 7
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  1,  7, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  3,  7, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  5,  7, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  7,  7, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  9,  7, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  1,  9, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  3,  9, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  5,  9, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  7,  9, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  9,  9, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  1, 11, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  3, 11, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  5, 11, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  7, 11, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  9, 11, BGEVENT_READ, VermilionGymTrashCan
-	bg_event  3, 15, BGEVENT_READ, VermilionGymStatue
-	bg_event  6, 15, BGEVENT_READ, VermilionGymStatue
+	bg_event  3, 21, BGEVENT_READ, VermilionGymStatue
+	bg_event  6, 21, BGEVENT_READ, VermilionGymStatue
 
 	def_object_events
 	object_event  5,  2, SPRITE_SURGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, VermilionGymSurgeScript, -1
-	object_event  8,  8, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerGentlemanGregory, -1
-	object_event  4,  7, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 3, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerGuitaristVincent, -1
-	object_event  0, 10, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerJugglerHorton, -1
-	object_event  7, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 1, VermilionGymGuideScript, -1
+	object_event  6, 12, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerGentlemanGregory, -1
+	object_event  3, 16, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 3, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerGuitaristVincent, -1
+	object_event  3,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerJugglerHorton, -1
+	object_event  7, 21, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 1, VermilionGymGuideScript, -1

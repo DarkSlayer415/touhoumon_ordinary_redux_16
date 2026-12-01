@@ -272,7 +272,7 @@ ENDM
 	map_attributes FuchsiaCity, FUCHSIA_CITY, $0f, SOUTH | WEST | EAST
 	connection south, Route19, ROUTE_19, 0
 	connection west, Route18, ROUTE_18, 7
-	connection east, Route15, ROUTE_15, 9
+	connection east, Route15, ROUTE_15, 8
 
 	map_attributes Route18, ROUTE_18, $43, WEST | EAST
 	connection west, Route17, ROUTE_17, -38
@@ -295,12 +295,12 @@ ENDM
 	connection east, SaffronCity, SAFFRON_CITY, -9
 
 	map_attributes Route15, ROUTE_15, $0f, WEST | EAST
-	connection west, FuchsiaCity, FUCHSIA_CITY, -9
-	connection east, Route14, ROUTE_14, -9
+	connection west, FuchsiaCity, FUCHSIA_CITY, -8
+	connection east, Route14, ROUTE_14, -8
 
 	map_attributes Route14, ROUTE_14, $43, NORTH | WEST
 	connection north, Route13, ROUTE_13, 0
-	connection west, Route15, ROUTE_15, 9
+	connection west, Route15, ROUTE_15, 8
 
 	map_attributes Route13, ROUTE_13, $43, NORTH | SOUTH
 	connection north, Route12, ROUTE_12, 20
@@ -344,8 +344,8 @@ ENDM
 	connection west, Route4, ROUTE_4, 5
 	connection east, Route9, ROUTE_9, 9
 
-	map_attributes Route9, ROUTE_9, $2c, SOUTH | WEST
-	connection south, Route10North, ROUTE_10_NORTH, 20
+	map_attributes Route9, ROUTE_9, $2c, WEST | EAST
+	connection east, Route10North, ROUTE_10_NORTH, 0
 	connection west, CeruleanCity, CERULEAN_CITY, -9
 
 	map_attributes Route24, ROUTE_24, $2c, NORTH | SOUTH
@@ -367,8 +367,7 @@ ENDM
 	connection west, SaffronCity, SAFFRON_CITY, -9
 	connection east, LavenderTown, LAVENDER_TOWN, 0
 
-	map_attributes Route10North, ROUTE_10_NORTH, $2c, NORTH | SOUTH
-	connection north, Route9, ROUTE_9, -20
+	map_attributes Route10North, ROUTE_10_NORTH, $2c, SOUTH | WEST
 	connection south, Route10South, ROUTE_10_SOUTH, 0
 
 	map_attributes Route10South, ROUTE_10_SOUTH, $2c, NORTH | SOUTH
